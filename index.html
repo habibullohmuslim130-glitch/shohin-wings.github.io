@@ -1,0 +1,194 @@
+<body><!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shohin Wings — Авиаконструктор</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #07050f 0%, #120c24 100%);
+            color: #ffffff;
+            font-family: -apple-system, sans-serif;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 440px;
+            margin: 0 auto;
+            text-align: center;
+            padding-bottom: 30px;
+        }
+        
+        h1 {
+            color: #00d2ff;
+            font-size: 34px;
+            font-weight: 900;
+            margin: 25px 0 5px 0;
+            text-shadow: 0 0 15px rgba(0, 210, 255, 0.6);
+            letter-spacing: 1px;
+        }
+        
+        .subtitle {
+            color: #ff007f;
+            text-transform: uppercase;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+        
+        .bio {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #d1d1e0;
+            margin: 25px 0;
+            background: rgba(255, 255, 255, 0.04);
+            padding: 18px;
+            border-radius: 16px;
+            border: 1px solid rgba(0, 210, 255, 0.2);
+            text-align: left;
+        }
+        
+        .btn {
+            display: block;
+            padding: 16px;
+            margin-bottom: 16px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            transition: transform 0.2s ease;
+            text-align: center;
+        }
+        
+        .btn:active {
+            transform: scale(0.95);
+        }
+        
+        .btn-instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .btn-tiktok { background: #000000; border: 2px solid #ff0050; }
+        .btn-video { background: rgba(26, 21, 58, 0.8); border: 1px solid #ff007f; }
+        .btn-build { background: rgba(26, 21, 58, 0.8); border: 1px solid #ffaa00; }
+        
+        /* Тугмаи Мубодилаи Умумӣ */
+        .btn-share {
+            background: linear-gradient(90deg, #00d2ff, #ff007f);
+            color: #ffffff;
+            margin-top: 30px;
+            cursor: pointer;
+            border: none;
+            width: 100%;
+            box-shadow: 0 0 15px rgba(0, 210, 255, 0.5);
+        }
+        
+        h2 {
+            color: #00d2ff;
+            font-size: 21px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            text-align: left;
+            border-left: 4px solid #ff007f;
+            padding-left: 12px;
+        }
+        
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+        .card {
+            background: #130e26;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        .card img {
+            width: 100%;
+            display: block;
+        }
+        .card-desc {
+            padding: 12px;
+            font-size: 13px;
+            color: #ffffff;
+            background: rgba(7, 5, 15, 0.8);
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>SHOHIN WINGS</h1>
+        <div class="subtitle">Авиаконструктори ҷавон аз Тоҷикистон</div>
+        
+        <div class="bio">
+            Салом! Ман Шоҳин, 17-сола. Дар Тоҷикистон мустақилона ҳавопаймоҳо ва дронҳо месозам. Аз пеноплекси оддӣ то моделҳои мураккаби Extra 300! Раванди сохтан ва парвозҳоро пайгирӣ кунед:
+        </div>
+
+        <a href="https://www.instagram.com/shohin_wings" class="btn btn-instagram" target="_blank">📸 Пайвастшавӣ ба Instagram</a>
+        <a href="https://www.tiktok.com/@shohin_wings" class="btn btn-tiktok" target="_blank">🎵 Маро дар TikTok бинед</a>
+
+        <h2>🎬 Наворҳои видеоӣ (Instagram Reels):</h2>
+        <a href="https://www.instagram.com/reel/DaXEy2TN4RC/" class="btn btn-video" target="_blank">🛩️ Видеои парвози Extra 300</a>
+        <a href="https://www.instagram.com/reel/DaXFfhGthB8/" class="btn btn-video" target="_blank">🚀 Навори санҷиши техникӣ</a>
+        <a href="https://www.instagram.com/reel/DZYmDAuCqo-/" class="btn btn-build" target="_blank">🛠️ Навори раванди кор ва сохтан</a>
+
+        <h2>📸 Галерея: Раванди сохтан ва натиҷа</h2>
+        
+        <div class="gallery">
+            <div class="card">
+                <img src="https://i.ibb.co/tPbYRmbj/shohin-ijn.jpg" alt="Extra 300">
+                <div class="card-desc">🛩️ Модели тайёри Extra 300-и худсохти ман</div>
+            </div>
+            <div class="card">
+                <img src="https://i.ibb.co/C5bkb3Tv/image.jpg" alt="Раванд">
+                <div class="card-desc">🛠️ Саршавии кор ва ченкунӣ</div>
+            </div>
+            <div class="card">
+                <img src="https://i.ibb.co/wNWw3Tyt/IMG-20260221-090908.jpg" alt="Раванд">
+                <div class="card-desc">✂️ Буридани қисмҳо</div>
+            </div>
+            <div class="card">
+                <img src="https://i.ibb.co/ztBwx6m/1771915093289.jpg" alt="Раванд">
+                <div class="card-desc">✈️ Сохтани қанотҳои ҳавопаймо</div>
+            </div>
+            <div class="card">
+                <img src="https://i.ibb.co/MkLrv81h/image.jpg" alt="Раванд">
+                <div class="card-desc">🔧 Системаи идоракунӣ</div>
+            </div>
+        </div>
+
+        <button class="btn btn-share" onclick="shareWebsite()">🚀 Сайти маро ба ҷаҳон нишон деҳ</button>
+        
+    </div>
+
+    <script>
+        function shareWebsite() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Shohin Wings',
+                    text: 'Сайти расмии Шоҳин — Авиаконструктори ҷавон аз Тоҷикистон!',
+                    url: 'https://shohin-wings.github.io'
+                }).catch(console.error);
+            } else {
+                var dummy = document.createElement('input');
+                document.body.appendChild(dummy);
+                dummy.value = 'https://shohin-wings.github.io';
+                dummy.select();
+                document.execCommand('copy');
+                document.body.removeChild(dummy);
+                alert('Линки сайт нусхабардорӣ шуд! Ба дилхоҳ барнома (Instagram, TikTok) даромада, Вставить кунед.');
+            }
+        }
+    </script>
+
+</body>
+</html>
